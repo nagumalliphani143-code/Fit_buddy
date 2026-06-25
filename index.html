@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fit Buddy</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>🏋️ Fit Buddy</h1>
+    <p class="subtitle">Your personal fitness tracker</p>
+
+    <!-- BMI Calculator -->
+    <section class="card">
+      <h2>BMI Calculator</h2>
+      <input type="number" id="height" placeholder="Enter height in cm" />
+      <input type="number" id="weight" placeholder="Enter weight in kg" />
+      <button onclick="calculateBMI()">Calculate BMI</button>
+      <p id="bmiResult"></p>
+    </section>
+
+    <!-- Water Intake Tracker -->
+    <section class="card">
+      <h2>Water Intake Tracker</h2>
+      <p>Glasses of water today: <span id="waterCount">0</span></p>
+      <button onclick="addWater()">+ Add Glass</button>
+    </section>
+
+    <!-- Workout Planner -->
+    <section class="card">
+      <h2>Workout Planner</h2>
+
+      <div class="exercise-input-box">
+        <input type="text" id="exerciseName" placeholder="Enter exercise name" />
+        <input type="number" id="exerciseDuration" placeholder="Duration (min)" />
+        <button class="add-btn" onclick="addWorkout()">➕ Add</button>
+      </div>
+
+      <ul id="workoutList"></ul>
+    </section>
+
+    <!-- Calories Tracker -->
+    <section class="card">
+      <h2>Calories Tracker</h2>
+      <input type="text" id="foodName" placeholder="Food name" />
+      <input type="number" id="foodCalories" placeholder="Calories" />
+      <button onclick="addCalories()">Add Food</button>
+      <p>Total Calories: <span id="totalCalories">0</span></p>
+      <ul id="foodList"></ul>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
